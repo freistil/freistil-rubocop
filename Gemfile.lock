@@ -1,7 +1,7 @@
 PATH
   remote: .
   specs:
-    freistil-rubocop (0.9.0)
+    freistil-rubocop (0.10.0)
       rubocop
       rubocop-rspec
 
